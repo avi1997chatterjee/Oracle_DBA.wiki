@@ -63,12 +63,16 @@ ANS: cat part1.txt part2.txt > final.txt
 
 
 16. Display only the number of lines in /etc/services.
+<img width="460" height="49" alt="image" src="https://github.com/user-attachments/assets/2325a72b-6c19-450e-a25f-40bc76ef8d23" />
 
 
 17. Find all lines containing the word “error” inside /var/log.
+<img width="716" height="616" alt="image" src="https://github.com/user-attachments/assets/72729364-002c-4abf-8b65-e7f562daedba" />
+<img width="672" height="624" alt="image" src="https://github.com/user-attachments/assets/5fb05b48-5680-4a2c-99a4-681fb85e7797" />
 
 
 18. Search recursively for the keyword “error” inside /var/log.
+<img width="538" height="170" alt="image" src="https://github.com/user-attachments/assets/7fbde012-c59c-4594-972a-ee4af12d93af" />
 
 
 19. Count how many times the word “failed” appears in auth.log.
