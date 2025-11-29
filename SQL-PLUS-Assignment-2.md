@@ -67,7 +67,13 @@
 
 
 19. Display the employee name and the number of months worked till today
+<img width="1262" height="397" alt="image" src="https://github.com/user-attachments/assets/d04bf580-aa74-4068-af44-b3a6ab6147ed" />
+
+
 20. Display the employee name and the hire year
+<img width="818" height="677" alt="image" src="https://github.com/user-attachments/assets/a1c51e01-9a57-48a1-81f4-5ad14d49536c" />
+
+
 21. Display the employee name and hire_date + 30 days using date arithmetic.
 22. Display the employee name, hire_date, and add 6 months to hire_date using
 ADD_MONTHS.
