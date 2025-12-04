@@ -75,7 +75,15 @@
 
 
 21. Display the employee name and hire_date + 30 days using date arithmetic.
+<img width="1180" height="477" alt="image" src="https://github.com/user-attachments/assets/f408fa9a-14d4-4ec6-ab28-38b439bf79c9" />
+
+
 22. Display the employee name, hire_date, and add 6 months to hire_date using
 ADD_MONTHS.
+<img width="1604" height="567" alt="image" src="https://github.com/user-attachments/assets/6469c5cb-2481-47a1-b529-5103b64bcd46" />
+
+
 23. Display the employee name and the day name (e.g., Monday, Tuesday) of their
 hire_date
+<img width="1182" height="885" alt="image" src="https://github.com/user-attachments/assets/626432f8-842b-4e85-879d-b724c0b4b994" />
+<img width="532" height="536" alt="image" src="https://github.com/user-attachments/assets/a0b5f723-46fd-4915-b35e-7360b23dbb24" />
