@@ -15,8 +15,8 @@
 
 
 5. Display employees whose salary is less than 5000.
-<img width="1837" height="981" alt="image" src="https://github.com/user-attachments/assets/d470bfdc-fb4a-4616-8d20-c6d012ce0d39" />
-<img width="1820" height="683" alt="image" src="https://github.com/user-attachments/assets/01e71e3e-962a-4806-adfe-1191aa7c69fb" />
+<img width="962" height="727" alt="image" src="https://github.com/user-attachments/assets/1de831a2-b857-4dd1-8f36-d19a0a291cdf" />
+<img width="364" height="616" alt="image" src="https://github.com/user-attachments/assets/e87117eb-2999-44b4-b38d-08b9c0f4d7da" />
 
 
 6. Display employees who belong to department_id = 90.
@@ -63,8 +63,7 @@
 
 
 16. Display employees whose commission_pct is not null.
-<img width="1849" height="428" alt="image" src="https://github.com/user-attachments/assets/35f8015f-39c5-44ee-923d-2b2a705677f7" />
-<img width="1828" height="381" alt="image" src="https://github.com/user-attachments/assets/770ac676-06db-4729-8268-47b3f4f6139d" />
+<img width="939" height="892" alt="image" src="https://github.com/user-attachments/assets/7c760486-d4c9-45f6-a069-ffca83f715fc" />
 
 
 17. Display employees who have job_id = 'SA_MAN' and salary greater then 10000.
